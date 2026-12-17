@@ -1,0 +1,8 @@
+{"op":"record","id":"1","room":"club","speaker":"a","text":"Blair lives in Seattle.","at":1,"names":{"b":"Blair"}}
+{"op":"recall","room":"club","subject":"b","key":"city"}
+{"op":"record","id":"2","room":"club","speaker":"b","text":"I now live in Boston.","at":2}
+{"op":"context","room":"club","targets":[["b","city"]]}
+{"op":"recall","room":"dm","subject":"b","key":"city"}
+{"op":"forget_person","room":"club","person":"b"}
+{"op":"record","id":"2","room":"club","speaker":"b","text":"I now live in Boston.","at":2}
+{"op":"recall","room":"club","subject":"b","key":"city"}
